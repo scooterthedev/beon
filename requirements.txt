@@ -1,5 +1,5 @@
 slack-sdk==3.26.1
 PyGithub==2.1.1
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 schedule==1.2.0
 pytz==2023.3 
